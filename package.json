@@ -1,0 +1,15 @@
+{
+  "name": "practica-7-api-mongodb",
+  "version": "1.0.0",
+  "description": "practica-7-api-mongodb",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "mongoose": "^9.13.1"
+  }
+}
