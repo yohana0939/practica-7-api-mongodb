@@ -1,22 +1,23 @@
-# Práctica 6 - API REST de productos
+# Práctica 7 - API REST de productos con MongoDB
+
+API REST hecha con Node.js, Express y Mongoose que guarda los productos en MongoDB Atlas.
 
 ## Cómo ejecutar
 
-```bash
-npm install
-npm start
-```
-
-El servidor corre en http://localhost:3000
+1. Instalar dependencias: `npm install`
+2. Crear un archivo `.env` en la raíz con:
+   - `MONGODB_URI` (cadena de conexión de MongoDB Atlas)
+   - `PORT=3000`
+3. Iniciar el servidor: `npm start`
 
 ## Endpoints
 
-| Método | Ruta              | Estado        |
-|--------|-------------------|---------------|
-| GET    | /productos        | Implementado  |
-| GET    | /productos/:id    | Implementado  |
-| POST   | /productos        | **Por completar** |
-| PUT    | /productos/:id    | **Por completar** |
-| DELETE | /productos/:id    | **Por completar** |
+- GET /productos
+- GET /productos/:id
+- POST /productos
+- PUT /productos/:id
+- DELETE /productos/:id
 
-Lee el documento de la práctica para ver los requisitos de cada método.
+## Autora
+
+Yohana Montero Sanchez - 2025-0939
